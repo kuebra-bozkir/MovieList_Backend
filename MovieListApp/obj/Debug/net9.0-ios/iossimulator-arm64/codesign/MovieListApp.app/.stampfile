@@ -1,0 +1,1 @@
+-v --force --timestamp=none --sign - --entitlements /Users/niklasniggemann/kuebra/AppDevelopment/MovieListApp/obj/Debug/net9.0-ios/iossimulator-arm64/Entitlements.xcent /Users/niklasniggemann/kuebra/AppDevelopment/MovieListApp/bin/Debug/net9.0-ios/iossimulator-arm64/MovieListApp.app
