@@ -59,7 +59,9 @@ api.MapPost("/lists", async (CreateListRequest req, AppDbContext db) =>
 // DELETE /api/lists/{id}
 api.MapDelete("/lists/{id}", async (string id, AppDbContext db) =>
 {
-    var list = await db.MovieLists.FindAsync(id);
+    var list = await db.MovieLists
+        .Include(l => l.Movies)
+        .FirstOrDefaultAsync(l => l.Id == id);
     if (list is null) return Results.NotFound();
 
     db.MovieLists.Remove(list);

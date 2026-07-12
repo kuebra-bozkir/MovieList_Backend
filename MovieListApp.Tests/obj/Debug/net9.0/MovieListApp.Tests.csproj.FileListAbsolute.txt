@@ -303,7 +303,6 @@
 /Users/niklasniggemann/kuebra/AppDevelopment/MovieListApp.Tests/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.dll
 /Users/niklasniggemann/kuebra/AppDevelopment/MovieListApp.Tests/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Abstractions.dll
 /Users/niklasniggemann/kuebra/AppDevelopment/MovieListApp.Tests/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Design.dll
-/Users/niklasniggemann/kuebra/AppDevelopment/MovieListApp.Tests/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.InMemory.dll
 /Users/niklasniggemann/kuebra/AppDevelopment/MovieListApp.Tests/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Relational.dll
 /Users/niklasniggemann/kuebra/AppDevelopment/MovieListApp.Tests/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Sqlite.dll
 /Users/niklasniggemann/kuebra/AppDevelopment/MovieListApp.Tests/bin/Debug/net9.0/Microsoft.Extensions.Caching.Abstractions.dll
@@ -530,3 +529,4 @@
 /Users/niklasniggemann/kuebra/AppDevelopment/MovieListApp.Tests/obj/Debug/net9.0/MovieListApp.Tests.pdb
 /Users/niklasniggemann/kuebra/AppDevelopment/MovieListApp.Tests/obj/Debug/net9.0/MovieListApp.Tests.genruntimeconfig.cache
 /Users/niklasniggemann/kuebra/AppDevelopment/MovieListApp.Tests/obj/Debug/net9.0/ref/MovieListApp.Tests.dll
+/Users/niklasniggemann/kuebra/AppDevelopment/MovieListApp.Tests/obj/Debug/net9.0/MovieListApp.Tests.sourcelink.json

@@ -22,7 +22,7 @@ public partial class AddToListViewModel : BaseViewModel
     private string _newListName = string.Empty;
 
     [ObservableProperty]
-    private int _userRating = 5;
+    private double _userRating = 5;
 
     [ObservableProperty]
     private string _userNote = string.Empty;
@@ -68,7 +68,7 @@ public partial class AddToListViewModel : BaseViewModel
         }
 
         var saved = SavedMovie.FromSearchResult(Movie);
-        saved.UserRating = UserRating;
+        saved.UserRating = (int)UserRating;
         saved.UserNote = UserNote;
 
         await _storage.AddMovieAsync(target.Id, saved);

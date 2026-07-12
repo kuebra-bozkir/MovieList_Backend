@@ -633,3 +633,8 @@
 /Users/niklasniggemann/kuebra/AppDevelopment/MovieListApp/obj/Debug/net9.0-ios/iossimulator-arm64/MovieListApp.pdb
 /Users/niklasniggemann/kuebra/AppDevelopment/MovieListApp/obj/Debug/net9.0-ios/iossimulator-arm64/MovieListApp.genruntimeconfig.cache
 /Users/niklasniggemann/kuebra/AppDevelopment/MovieListApp/obj/Debug/net9.0-ios/iossimulator-arm64/ref/MovieListApp.dll
+/Users/niklasniggemann/kuebra/AppDevelopment/MovieListApp/obj/Debug/net9.0-ios/iossimulator-arm64/resourcestamps/SQLite-net.stamp
+/Users/niklasniggemann/kuebra/AppDevelopment/MovieListApp/obj/Debug/net9.0-ios/iossimulator-arm64/resourcestamps/SQLitePCLRaw.batteries_v2.stamp
+/Users/niklasniggemann/kuebra/AppDevelopment/MovieListApp/obj/Debug/net9.0-ios/iossimulator-arm64/resourcestamps/SQLitePCLRaw.core.stamp
+/Users/niklasniggemann/kuebra/AppDevelopment/MovieListApp/obj/Debug/net9.0-ios/iossimulator-arm64/resourcestamps/SQLitePCLRaw.provider.sqlite3.stamp
+/Users/niklasniggemann/kuebra/AppDevelopment/MovieListApp/obj/Debug/net9.0-ios/iossimulator-arm64/MovieListApp.sourcelink.json

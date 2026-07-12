@@ -152,3 +152,4 @@
 /Users/niklasniggemann/kuebra/AppDevelopment/MovieListApp.Api/obj/Debug/net9.0/MovieListApp.Api.pdb
 /Users/niklasniggemann/kuebra/AppDevelopment/MovieListApp.Api/obj/Debug/net9.0/MovieListApp.Api.genruntimeconfig.cache
 /Users/niklasniggemann/kuebra/AppDevelopment/MovieListApp.Api/obj/Debug/net9.0/ref/MovieListApp.Api.dll
+/Users/niklasniggemann/kuebra/AppDevelopment/MovieListApp.Api/obj/Debug/net9.0/MovieListApp.Api.sourcelink.json
